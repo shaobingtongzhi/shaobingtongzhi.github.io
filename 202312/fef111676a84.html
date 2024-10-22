@@ -467,7 +467,7 @@ header .header__right .dropdown-menus .dropdown-menu {
       
       <span class="post-meta">
         <span class="p-dot"></span>
-        共 180 字
+        共 199 字
       </span>
     
     
@@ -495,22 +495,28 @@ header .header__right .dropdown-menus .dropdown-menu {
 <div class="article-m">
   <div class="post-toc">
     
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%AE%80%E4%BB%8B"><span class="toc-number">1.</span> <span class="toc-text">简介</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="toc-number">2.</span> <span class="toc-text">使用场景</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%85%E5%86%B5%E4%B8%80"><span class="toc-number">2.1.</span> <span class="toc-text">情况一</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%85%E5%86%B5%E4%BA%8C"><span class="toc-number">2.2.</span> <span class="toc-text">情况二</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%B6%E4%BB%96"><span class="toc-number">3.</span> <span class="toc-text">其他</span></a></li></ol>
+      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%AE%80%E4%BB%8B"><span class="toc-number">1.</span> <span class="toc-text">简介</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="toc-number">2.</span> <span class="toc-text">使用场景</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%85%E5%86%B5%E4%B8%80"><span class="toc-number">2.1.</span> <span class="toc-text">情况一</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%85%E5%86%B5%E4%BA%8C"><span class="toc-number">2.2.</span> <span class="toc-text">情况二</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%85%E5%86%B5%E4%B8%89"><span class="toc-number">2.3.</span> <span class="toc-text">情况三</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%B6%E4%BB%96"><span class="toc-number">3.</span> <span class="toc-text">其他</span></a></li></ol>
     
   </div>
     <div id="article">
       <div id="post-content" class="markdown-body textretty">
         <h1 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h1><p>Windows操作系统下自定义右键菜单功能有的时候可以实实在在的提高工作的效率</p>
 <h1 id="使用场景"><a href="#使用场景" class="headerlink" title="使用场景"></a>使用场景</h1><p>打开注册表Win + R ,然后输入regedit</p>
-<p><img src="https://cdn.jsdelivr.net/gh/hfshaobing/picx-images-hosting@master/20240115/2024-01-15_103633.n3qpxosn1pc.webp"></p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20240115/2024-01-15_103633.n3qpxosn1pc.webp"></p>
 <h2 id="情况一"><a href="#情况一" class="headerlink" title="情况一"></a>情况一</h2><p>桌面上右键弹窗里自定义</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">计算机\HKEY_CLASSES_ROOT\Directory\Background\shell</span><br></pre></td></tr></table></figure>
 
-<p><img src="https://cdn.jsdelivr.net/gh/hfshaobing/picx-images-hosting@master/20231225/2023-12-25_145938.69tzqi3urs00.webp"></p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20231225/2023-12-25_145938.69tzqi3urs00.webp"></p>
 <h2 id="情况二"><a href="#情况二" class="headerlink" title="情况二"></a>情况二</h2><p>在某个文件夹上右键</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">计算机\HKEY_CLASSES_ROOT\Folder\shell\</span><br></pre></td></tr></table></figure>
 
-<p><img src="https://cdn.jsdelivr.net/gh/hfshaobing/picx-images-hosting@master/20231225/2023-12-25_153818.5r2bz5ao0vg0.webp"></p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20231225/2023-12-25_153818.5r2bz5ao0vg0.webp"></p>
+<h2 id="情况三"><a href="#情况三" class="headerlink" title="情况三"></a>情况三</h2><p>在文件上右键</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">计算机\HKEY_CLASSES_ROOT\*\shell\</span><br></pre></td></tr></table></figure>
+
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20240429/Snipaste_2024-04-29_11-35-19.3jvem6jy35i0.webp"></p>
+<p>实际效果：</p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20240429/Snipaste_2024-04-29_11-39-53.64s14kawhjo0.webp"></p>
 <h1 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h1><p>关于 <font color=red><strong>鼠标单击右键时，菜单移动到鼠标左侧的问题</strong></font></p>
 <ol>
 <li><p>如果想将菜单移动到图标的右侧，请按 Windows 键 + R 打开”运行”框。</p>
@@ -518,11 +524,11 @@ header .header__right .dropdown-menus .dropdown-menu {
 <li><p>在运行框里输入 <font color=red><strong>shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}</strong> </font>并按 Enter。</p>
 </li>
 </ol>
-<p><img src="https://cdn.jsdelivr.net/gh/hfshaobing/picx-images-hosting@master/20240310/2024-03-10_105710.66e4i0wdkpo0.webp"></p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20240310/2024-03-10_105710.66e4i0wdkpo0.webp"></p>
 <ol start="3">
 <li>选择“其他”选项卡，切换“惯用右手”惯用左手“按钮，点击确定即可</li>
 </ol>
-<p><img src="https://cdn.jsdelivr.net/gh/hfshaobing/picx-images-hosting@master/20240310/2024-03-10_105817.1bbfzkextfc0.webp"></p>
+<p><img src="https://github.com/hfshaobing/picx-images-hosting/raw/master/20240310/2024-03-10_105817.1bbfzkextfc0.webp"></p>
 
       </div>
     </div>
@@ -554,7 +560,7 @@ header .header__right .dropdown-menus .dropdown-menu {
 
   <div class="post-copyright">
     <p style="margin: 5px 0;">文章作者：<a href="/">nuc_八道门</a></p>
-    <p style="margin: 5px 0;">文章链接：<a href="https://blog.nucbadaomen.link/202312/fef111676a84.html">https://blog.nucbadaomen.link/202312/fef111676a84.html</a></p>
+    <p style="margin: 5px 0;">文章链接：<a href="https://shaobingtongzhi.github.io/202312/fef111676a84.html">https://shaobingtongzhi.github.io/202312/fef111676a84.html</a></p>
     <p style="margin: 5px 0;">版权声明：本博客所有文章除特别声明外，均采用 <a target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh" rel="nofollow noopener noopener">CC BY-SA 4.0 协议</a> ，转载请注明出处，谢谢。</p>
   </div>
   
@@ -607,16 +613,6 @@ header .header__right .dropdown-menus .dropdown-menu {
 
     
 
-    
-      document.addEventListener('copy', function (event) {
-      const clipboardData = event.clipboardData || window.clipboardData;
-      if (!clipboardData) { return; }
-      const text = window.getSelection().toString();
-      if (text) {
-        event.preventDefault();
-        clipboardData.setData('text/plain', text + '很荣幸能帮到你');
-      }
-    });
     
   /* 小彩蛋: 饮茶先啦 */
   setTimeout(() => {

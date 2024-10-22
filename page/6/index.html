@@ -447,9 +447,9 @@ header .header__right .dropdown-menus .dropdown-menu {
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202311/b84f6f49b07d.html">
+            <a href="/202312/9c4e401488e2.html">
             
-            如何使用手机做电脑的网卡</a>
+            Mac下如何使用NTFS格式的U盘</a>
           </h3>
           <p class="index-excerpt">
               
@@ -457,176 +457,22 @@ header .header__right .dropdown-menus .dropdown-menu {
                 
               
               
+在Mac上使用U盘时，发现只能读取，不能写入，因为U盘的格式时Windows的NTFS格式，有什么办法可以让我们能正常读写U盘呢？
 
-背景笔记本太老旧了，自带的无线网卡搜不到路由器的5G wifi，或者搜到的信号弱；台式机不方便安装网线，又不想买无线网卡
-实验硬件
-台式机或笔记本
-
-手机（华为P10）
-
-数据线
+方案一步骤
+第一步：插入U盘
+第二步：打开终端输入下面命令，记住U盘的名字
+1diskutil list
 
 
-操作步骤
-手机和电脑用数据线连接
-手机连接家里的无线网络
-打开手机 设置-&gt;无线和网络-&gt;移动网络共享-&gt;USB 共享网络
-
-
-
+第三步：在&#x2F;etc目录下创建一个文件fstab，并写入下面的内容
+1234567#创建fstab文件sudo touch /etc/fstabs
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-11-28 00:00" pubdate>
-                  2023-11-28
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202311/80a963300e17.html">
-            
-            干法</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              
-都本书耗时2天
-读本书耗时2天
-干就完了，通过拼命工作达到升华灵魂、陶冶情操的状态
-没有什么烦恼是通过努力工作解决不了的
-
-三种类型的人
-自燃型 - 在别人吩咐之前自发去干
-可燃型 - 等人吩咐才去干，有了命令才去做
-不燃型
-
-努力成为自燃型的人，起码也是可燃型，绝对不能成为不燃型
-工作观工作结果 &#x3D; 思维方式 * 热情 * 能力
-付出不亚于任何人的努力，当你竭尽全力时神灵就会出现
-
-
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-11-27 00:00" pubdate>
-                  2023-11-27
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202311/e1629769dacd.html">
-            
-            打造第二大脑</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              
-阅读本书持续了2-3天空闲时间
-书中提到的12个问题很重要，这些问题最好是开放性的问题，对我们去做知识的收集有很大帮助。
-书中推荐利用软件应用完成信息的存储、提取
-释放大脑，让大脑有更多的空间去做创意类的工作
-
-分享知识的目的在于分享，当然能帮助别人并不是一项义务。
-当我们收集到的知识越来越多的时候，内心的服务意识便会浮出水面。如果知识跟我们在内的任何人都没有影响，那它他又有什么意义呢？
-自我表
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-11-26 00:00" pubdate>
-                  2023-11-26
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202311/b586b4ed01bc.html">
-            
-            Alist与RaiDrive实现把网盘挂载在本地</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              
-
-解决网盘账号太多，需要下载不同的客户端，登录不同的账号问题
-让网盘变成类似我们系统的磁盘一样使用
-
-
-Alist一个支持多种存储的文件列表程序
-官网地址：https://alist.nn.ci/zh/
-守护进程用 .VBS 脚本启动和停止，分别创建两个脚本 分别是 启动.vbs 和 停止.vbs
-直接在和Alist启动程序同级文件夹里面双击启动即可，不用担心没有反应 直接去 浏览器访问即可
-启
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-11-14 00:00" pubdate>
-                  2023-11-14
+                <time datetime="2023-12-13 00:00" pubdate>
+                  2023-12-13
                 </time>
               
             
@@ -649,29 +495,390 @@ Alist一个支持多种存储的文件列表程序
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202311/215c93d2ee10.html">
+            <a href="/202312/bdae64bc8281.html">
             
-            Windows自启动设置</a>
+            Everything 一款Windows上的搜索引擎</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              设置自启动
-打开运行 Win + R 
-打开注册表 regedit
-在下面两个地方增加项即可
+              简介“Everything” 是 Windows 上一款搜索引擎，它能够基于文件名快速定位文件和文件夹位置。
+特点
+免费
+简洁
+快速
+占用系统资源非常少
+可实时监控系统文件变更
+无广告
 
-
-
+官网地址https://www.voidtools.com/zh-cn/
 
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-11-13 00:00" pubdate>
-                  2023-11-13
+                <time datetime="2023-12-10 00:00" pubdate>
+                  2023-12-10
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/b786665dbab7.html">
+            
+            4个操作系统原版镜像网站推荐</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              Windows
+MSDN,我告诉你
+MSDN,系统库
+HelloWindows
+
+HelloWindows 包含了 下载工具、激活工具、Office、window操作系统
+
+MSDN,山己几子木
+CentOS
+CentOS下载地址
+
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-10 00:00" pubdate>
+                  2023-12-10
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/55857dbfc4f7.html">
+            
+            资料搜索站点</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              学霸盘 - 百度网盘学习资料搜索下载神器
+盘友圈
+资源精灵 - 网盘搜索神器，可以替代云盘精灵、虫部落、盘搜搜等工具。
+懒盘搜索官网 - 分享阿里云盘搜索引擎
+新剧场-一个网盘资源分享小站
+搜片.com - 搜你想看的影片
+
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-10 00:00" pubdate>
+                  2023-12-10
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/e0ada9514647.html">
+            
+            01-Java学习路线</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              Java学习Java基础第一阶段
+Java语言概述与开发环境
+变量与运算符
+流程控制语句
+数组
+
+第二阶段
+面向对象编程
+
+第三阶段
+常用类和基础API 
+集合
+泛型
+异常处理
+File类与IO流
+多线程
+网络编程
+反射机制
+
+Java高级SpringBoot实战
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/a17b56d5bec9.html">
+            
+            02-Java语言概述与开发环境</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/e12a8bf220bd.html">
+            
+            03-变量与运算符</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/6482d018255b.html">
+            
+            05-数组</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/b2e10a6a700f.html">
+            
+            04-流程控制语句</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/db3da38703a6.html">
+            
+            Windows软件安装报2502、2503问题</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              安装windows 安装软件时出现2502，2503报错
+此现象是安装权限不足所致，此时，调用管理者权限cmd终端，终端内命令行安装即可。步骤如下：
+第一步：右键开始菜单，选择Windows PowerShell（管理员）
+
+第二步：进入安装包安装目录，执行安装命令即可
+1msiexec /package xxx.msi
+
+
+卸载windows 卸载软件时出现2502，2503报错
+第一步：进入安
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-04 00:00" pubdate>
+                  2023-12-04
                 </time>
               
             
@@ -681,227 +888,6 @@ Alist一个支持多种存储的文件列表程序
                   <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
                 
                   <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E5%AE%9E%E7%94%A8%E6%96%B9%E6%B3%95/">实用方法</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202311/6742ef5505a1.html">
-            
-            TVBox打包记录</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              TVBox 观影神器介绍一款开源的、可玩性极强的多端影音工具，用户可以自定义资源，市面上大部分影音工具都基于此二次开发。
-开源地址：
-https://github.com/CatVodTVOfficial/TVBoxOSC
-
-特点
-支持各类爬虫源、XP源、采集源等
-无限制，无广告
-支持本地功能，聚合模式
-支持去片头、片尾等
-
-接口地址https://raw.liucn.cc/box/m.json
-
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-11-05 00:00" pubdate>
-                  2023-11-05
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202310/355bba90d6e7.html">
-            
-            文件跨平台共享</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              文件跨平台共享介绍LocalSend 一款开源的跨平台文件传送软件，不需要互联网连接，依靠共享 Wifi 分享文件,与其他依赖外部服务器的消息传递应用程序不同，LocalSend 不需要互联网连接或第三方服务器，使其成为快速可靠的本地通信解决方案
-官网：https://localsend.org
-GitHub：https://github.com/localsend/localsend
-特点
-无需
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-10-25 00:00" pubdate>
-                  2023-10-25
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202310/bd0081249342.html">
-            
-            手机投屏到电脑</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              软件介绍源码地址：https://github.com/Tomotoes/scrcpy-gui
-Scrcpy 是由流行的Android模拟器Genymotion背后的团队创建的，但它本身并不是Android模拟器，它显示和控制通过USB（或通过TCP/IP）连接的Android设备，它不需要任何root访问权限，它适用于GNU/Linux、Windows和MacOS。
-如果你想在桌面上看到你的An
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-10-24 00:00" pubdate>
-                  2023-10-24
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202310/e77b609152a3.html">
-            
-            Inno Setup 教程</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              认识Inno Setup介绍一款开源、免费的可以用来制作exe软件安装流程的打包软件！！！
-官网地址：https://jrsoftware.org
-特点：
-
-支持自 2006 年以来的每个 Windows 版本
-支持创建单个 EXE 来安装程序，以便于在线分发
-标准窗口向导界面
-完整的卸载功能
-在任何地方创建快捷方式，包括在“开始”菜单和桌面上
-创建注册表和 .INI 条目
-在安装之前、期间或之后
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-10-22 00:00" pubdate>
-                  2023-10-22
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/EXE%E6%B5%81%E7%A8%8B%E5%88%B6%E4%BD%9C/">EXE流程制作</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202310/ffcfac2091b4.html">
-            
-            手机秒变电脑音箱</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              手机秒变电脑音箱介绍SoundWire 支持将我们的安卓设备变成无线扬声器，允许我们使用PC或笔记本电脑将任何音乐或音频从我们的电脑通过WIFI将低延时的实时声音传输到安卓设备。
-使用方法第一步：首先确保手机和PC在同一局域网内，就是说手机和PC连接着同一个无线网（wifi）
-第二步：在电脑端安装SoundWire Server服务端软件并启动。如下图
-
-第三步：在安卓手机上安装SoundWire
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-10-22 00:00" pubdate>
-                  2023-10-22
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
                 
               
             
@@ -915,7 +901,7 @@ Scrcpy 是由流行的Android模拟器Genymotion背后的团队创建的，但�
 
     <nav aria-label="navigation">
       <span class="pagination" id="pagination">
-        <a class="extend prev" rel="prev" href="/page/5/">&lt;</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/5/">5</a><span class="page-number current">6</span><a class="page-number" href="/page/7/">7</a><span class="space">&hellip;</span><a class="page-number" href="/page/11/">11</a><a class="extend next" rel="next" href="/page/7/">&gt;</a>
+        <a class="extend prev" rel="prev" href="/page/5/">&lt;</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/5/">5</a><span class="page-number current">6</span><a class="page-number" href="/page/7/">7</a><span class="space">&hellip;</span><a class="page-number" href="/page/12/">12</a><a class="extend next" rel="next" href="/page/7/">&gt;</a>
       </span>
     </nav>
 
@@ -957,16 +943,6 @@ Scrcpy 是由流行的Android模拟器Genymotion背后的团队创建的，但�
 
     
 
-    
-      document.addEventListener('copy', function (event) {
-      const clipboardData = event.clipboardData || window.clipboardData;
-      if (!clipboardData) { return; }
-      const text = window.getSelection().toString();
-      if (text) {
-        event.preventDefault();
-        clipboardData.setData('text/plain', text + '很荣幸能帮到你');
-      }
-    });
     
   /* 小彩蛋: 饮茶先啦 */
   setTimeout(() => {
