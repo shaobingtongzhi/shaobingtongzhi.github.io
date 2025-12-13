@@ -447,32 +447,33 @@ header .header__right .dropdown-menus .dropdown-menu {
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202309/ff917af0e76f.html">
+            <a href="/202312/b2e10a6a700f.html">
             
-            03.微信多开</a>
+            04-流程控制语句</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              关键点： CreateMuteX
-
+              
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-09-12 00:00" pubdate>
-                  2023-09-12
+                <time datetime="2023-12-07 00:00" pubdate>
+                  2023-12-07
                 </time>
               
             
             
               
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/">Java学习</a>
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/10-Wechat-Hook%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">10-Wechat Hook相关笔记</a>
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/">Java基础</a>
+                
+                  <span class="p-dot"></span><a href="/categories/Java%E5%AD%A6%E4%B9%A0/Java%E5%9F%BA%E7%A1%80/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/">第一阶段</a>
                 
               
             
@@ -486,285 +487,31 @@ header .header__right .dropdown-menus .dropdown-menu {
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202309/f235a329a98f.html">
+            <a href="/202312/db3da38703a6.html">
             
-            02.DLL注入工具开发</a>
+            Windows软件安装报2502、2503问题</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              
+              安装windows 安装软件时出现2502，2503报错
+此现象是安装权限不足所致，此时，调用管理者权限cmd终端，终端内命令行安装即可。步骤如下：
+第一步：右键开始菜单，选择Windows PowerShell（管理员）
+
+第二步：进入安装包安装目录，执行安装命令即可
+1msiexec /package xxx.msi
+
+
+卸载windows 卸载软件时出现2502，2503报错
+第一步：进入安
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-09-12 00:00" pubdate>
-                  2023-09-12
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/10-Wechat-Hook%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">10-Wechat Hook相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202309/96298f62c212.html">
-            
-            Win32 API 开发</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              调试方法DOS窗口调试（推荐）123456789101112131415//1.声明全局变量，用来接收标准输出句柄HANDLE g_hOutput = 0; //接收标准输出句柄//2.入口添加下面两行代码AllocConsole(); //为调用进程分配一个控制台g_hOutput = GetStdHandle(STD_OUTPUT_HANDLE); //获得输出句柄//3.在需要调试输出地方添
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-09-12 00:00" pubdate>
-                  2023-09-12
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/10-Wechat-Hook%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">10-Wechat Hook相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202309/95c82dcc909d.html">
-            
-            01.寻找登录信息</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              OD的使用
-od 状态是运行，但是微信还是点不动怎么办
-
-选择上方工具栏t, Resume All Thread
-
-如何获取WeChatWin.dll基址
-
-选择上方工具栏e,找到WeChatWin.dll ，鼠标右键-》复制到剪贴板-》基址
-
-寻找Hook地址
-
-
-dd xxxxxxx    xxxxxxx表示在CE中找到的地址
-下断点：内存写入
-F8 单步执行，直到找到可以改变状态的地址
-
-
-
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-09-09 00:00" pubdate>
-                  2023-09-09
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/10-Wechat-Hook%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">10-Wechat Hook相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202308/c3cf87f83277.html">
-            
-            Git 相关知识</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              Git 相关知识git常用命令git add 命令将修改文件提交到暂存区
-git add
-
-例如：
-12345# 将所有文件提交到暂存区git add .# 将指定文件提交暂存区git add a.txt
-
-git restore 命令撤销提交到暂存区的文件1git restore --staged add.txt
-
-
-
-git remote 命令显示所有远程仓库
-git remote -v 显示
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-08-10 20:19" pubdate>
-                  2023-08-10
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/07-Git%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">07-Git相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202308/57d76910c18f.html">
-            
-            PHP 代码打包</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              PHP 代码打包
-shell脚本
-
-1234567891011121314151617181920#!/bin/shecho &#x27;Step1.开始拉取最新代码&gt;&gt;&#x27;git pull echo &#x27;Step2.开始比较差异文件&gt;&gt;&#x27;head=$(git rev-parse --short HEAD)lastHead=$(cat lastHe
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-08-01 20:19" pubdate>
-                  2023-08-01
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/PHP-%E4%BB%A3%E7%A0%81%E6%89%93%E5%8C%85/">PHP 代码打包</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202307/21e2f328ee23.html">
-            
-            Linux 防火墙</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              Linux里的防火墙
-注意：iptables 和 firewalld 服务不能同时启动
-
-iptables 防火墙iptables 简介iptables是集成在Linux内核中的包过滤防火墙系统。使用iptable可以添加、删除具体的过滤规则，iptables默认维护着4个表和5个链，所有的防火墙策略规则都被分别写入这些表与链中
-“四表”是指iptables的功能，默认的iptables规则表有f
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-07-23 00:00" pubdate>
-                  2023-07-23
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/06-Linux%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86/">06-Linux相关知识</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202306/f49693d1e942.html">
-            
-            Mac 关闭谷歌浏览器自动更新</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              Mac 关闭谷歌浏览器自动更新1234567891011121314# 进入浏览器安装目录cd /Users/xxxx/Library/Google# 查看更新程序的权限组 并记录aichaidngxuyuan:Google xxxx$ ls -ltotal 8-rw-------   1 xxxx  staff   61 10 25  2018 Google Chrome Brand.plist
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2023-06-19 20:19" pubdate>
-                  2023-06-19
+                <time datetime="2023-12-04 00:00" pubdate>
+                  2023-12-04
                 </time>
               
             
@@ -787,31 +534,40 @@ iptables 防火墙iptables 简介iptables是集成在Linux内核中的包过滤�
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202306/46e6862d9f94.html">
+            <a href="/202312/cf35debd3367.html">
             
-            数据库批量导入脚本</a>
+            如何阅读一本书</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              批量导入123456789101112131415161718192021222324252627282930313233#!/bin/bashbaseDir=&#x27;/var/lib/mysql&#x27; # mkdir gzipdbuser=&#x27;root&#x27;passwd=&#x27;123456&#x27;mycmd=&quot;mysql -u$dbuser -p$pa
+              
+本书阅读时长5-7天
+资讯太多和太少都会阻碍我们的理解力。
+要主动阅读
+
+在读《跃迁-成为高手的技术》时，作者古典提到了读此书可以提升读书的效率，所以就读了。
+捕手我们如何阅读一本书就像捕手如何接住球，捕手的艺术就在于能接住任何球的技巧——快速球、曲线球慢速球等，同理阅读也有技巧。
+棒球运动：投手-》捕手
+读书：作者-》读者
+怎么才能提高读书的效率在有限的时间内系统的粗略的去读可以提高效率，但是
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-06-13 20:19" pubdate>
-                  2023-06-13
+                <time datetime="2023-12-04 00:00" pubdate>
+                  2023-12-04
                 </time>
               
             
             
               
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/SHELL-%E8%84%9A%E6%9C%AC/">SHELL 脚本</a>
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
                 
               
             
@@ -825,34 +581,334 @@ iptables 防火墙iptables 简介iptables是集成在Linux内核中的包过滤�
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202305/9fcbe0e7e6a6.html">
+            <a href="/202312/65e9832f0d5b.html">
             
-            14.SpringBoot 集成分页插件 PageHelper</a>
+            跃迁 - 成为高手的技术</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              SpringBoot 集成分页插件PageHelper
- 分页是一个项目中最基本的功能之一，当我们使用MyBatis进行数据库操作时，利用PageHelper可以很方便的帮我们完成分页功能的实现！
+              
+本书阅读消耗时间3-4天
+带着目的读书、带着问题读书！
+相信幂律分布规则，基本所有的事物都符合这个规律
+要学会去做更少但是更好的事
+保持开放
 
-1. 添加依赖123456&lt;!-- 分页处理依赖包 --&gt;&lt;dependency&gt;    &lt;groupId&gt;com.github.pagehelper&lt;/gr
+主题跃迁这本书讲的主题是如何利用规律和趋势放大个人的努力
+知道知识在哪儿比知道知识是什么更重要，调用知识而非记忆知识。
+未来世界的认知能力是找到信息的搜索能力，运用信息的思考能力以及从大量信息里抓取趋势的洞察能力，智慧不等于信息，记忆应交给电脑。
+你投入
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2023-05-15 20:19" pubdate>
-                  2023-05-15
+                <time datetime="2023-12-03 00:00" pubdate>
+                  2023-12-03
                 </time>
               
             
             
               
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/01-Spring%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">01-Spring学习笔记</a>
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202312/5737797ddb1b.html">
+            
+            Windows操作系统如何查看HEIC格式的照片</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              HEIC格式是苹果为了保证压缩比且能保证图片清晰而推出的专有的照片格式，所以只能在苹果设备上直接查看。
+如何在Windows设备上查看呢？
+推荐安装Windows10支持的 - HEIF 图像拓展
+应用程序HeicToJPEG.exe需要将heic格式的图片和应用放在一起，双击应用即可
+
+HeicToJpg.v0.2解压HeicToJpg.v0.2.zip压缩包
+需要将heic格式的图片放在inp
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-12-01 00:00" pubdate>
+                  2023-12-01
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202311/afa338206886.html">
+            
+            找书新世界</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              推荐
+Zlibrary - 全球最大数字图书馆
+
+自动获取Zlibrary最新网址的神奇邮箱 blackbox@1delivery.re 任意发送一份邮件即可
+Zlibrary官网应用下载页：地址
+官方Telegram：地址
+官方中文Telegram：地址
+
+
+书享家 - 一个电子书的下载导航站
+
+鸠摩搜索 - 文档搜索引擎
+
+书栈网 - 程序员IT互联网开源编程书籍免费阅读
+
+
+格式转换epub
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-11-30 00:00" pubdate>
+                  2023-11-30
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202311/d2cfe85d5ba0.html">
+            
+            哪有没时间那回事</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+耗时2-3天
+晚上睡不着，一定是还不够累，那就早晨早点起，倒逼晚上早睡
+通过打卡可以帮助我们达到坚持的目的
+
+清单制作一天的事务清单，按照清单的内容来安排自己的时间，逐渐优化清单项，以此来控制自己的时间。
+番茄工作法书中提到的番茄工作法就是每工作25分钟休息5分钟，如此循环四次后休息半小时为一轮。这个方法有点机械，但是可以作为训练专注力的基本方法。可以把它当作手段，但不能依赖它！
+打卡通过对期望
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-11-29 00:00" pubdate>
+                  2023-11-29
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202311/5b0d3f62d75a.html">
+            
+            Gif录制工具</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              简介一款开源、免费的可以将屏幕录制为Gif格式的工具，并且可以对录制结果进行编辑
+官方地址：ScreenToGif - 录制屏幕，编辑并保存为 gif、视频或其他格式
+开源地址：https://github.com/NickeManarin/ScreenToGif
+支持
+Windows
+
+
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-11-28 00:00" pubdate>
+                  2023-11-28
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202311/b84f6f49b07d.html">
+            
+            如何使用手机做电脑的网卡</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+
+背景笔记本太老旧了，自带的无线网卡搜不到路由器的5G wifi，或者搜到的信号弱；台式机不方便安装网线，又不想买无线网卡
+实验硬件
+台式机或笔记本
+
+手机（华为P10）
+
+数据线
+
+
+操作步骤
+手机和电脑用数据线连接
+手机连接家里的无线网络
+打开手机 设置-&gt;无线和网络-&gt;移动网络共享-&gt;USB 共享网络
+
+
+
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-11-28 00:00" pubdate>
+                  2023-11-28
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202311/80a963300e17.html">
+            
+            干法</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+都本书耗时2天
+读本书耗时2天
+干就完了，通过拼命工作达到升华灵魂、陶冶情操的状态
+没有什么烦恼是通过努力工作解决不了的
+
+三种类型的人
+自燃型 - 在别人吩咐之前自发去干
+可燃型 - 等人吩咐才去干，有了命令才去做
+不燃型
+
+努力成为自燃型的人，起码也是可燃型，绝对不能成为不燃型
+工作观工作结果 &#x3D; 思维方式 * 热情 * 能力
+付出不亚于任何人的努力，当你竭尽全力时神灵就会出现
+
+
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2023-11-27 00:00" pubdate>
+                  2023-11-27
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/">读书汇</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E8%AF%BB%E4%B9%A6%E6%B1%87/2023/">2023</a>
                 
               
             
@@ -866,7 +922,7 @@ iptables 防火墙iptables 简介iptables是集成在Linux内核中的包过滤�
 
     <nav aria-label="navigation">
       <span class="pagination" id="pagination">
-        <a class="extend prev" rel="prev" href="/page/8/">&lt;</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/8/">8</a><span class="page-number current">9</span><a class="page-number" href="/page/10/">10</a><span class="space">&hellip;</span><a class="page-number" href="/page/13/">13</a><a class="extend next" rel="next" href="/page/10/">&gt;</a>
+        <a class="extend prev" rel="prev" href="/page/8/">&lt;</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/8/">8</a><span class="page-number current">9</span><a class="page-number" href="/page/10/">10</a><span class="space">&hellip;</span><a class="page-number" href="/page/15/">15</a><a class="extend next" rel="next" href="/page/10/">&gt;</a>
       </span>
     </nav>
 

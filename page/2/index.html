@@ -447,106 +447,322 @@ header .header__right .dropdown-menus .dropdown-menu {
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202406/1896221cf1f1.html">
+            <a href="/202504/ee9f8cbd7b6e.html">
             
-            Springboot代码中判断是否生产环境</a>
+            在Windows 11上安装vLLM的详细指南</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              s
-思路：
-把系统的环境变量注入
-工具类源码：
-12345678910111213@Componentpublic class MyComponent &#123;    private static Environment environment;    @Autowired    public MyComponent(Environment environment) &#123;       
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-06-04 00:00" pubdate>
-                  2024-06-04
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/01-Spring%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">01-Spring学习笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202406/0540bec94519.html">
-            
-            Springboot读取自定义的yml配置文件</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              在开发中经常会遇到读取自定义的yml配置文件
-第一步：添加配置类
-123456789@Configurationpublic class LoadCustomYmlConfig &#123;    @Bean    public YamlPropertiesFactoryBean alarmParamBean()&#123;        YamlPropertiesFactoryBean ypf
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-06-04 00:00" pubdate>
-                  2024-06-04
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/01-Spring%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">01-Spring学习笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202405/b85230591bb1.html">
-            
-            Jenkins实现自动化部署</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              安装123456docker pull jenkins/jenkinsdocker run -d -p 10240:8080 -p 10241:50000 -v E:/docker/jenkins/jenkins_home:/var/jenkins_home --name jenkins jenkins/jenkins:latest# 查看初始密码docker logs jenkins
+              重要说明vLLM官方不直接支持Windows，它主要设计用于Linux和类Unix系统。但是，您有几种方法可以在Windows 11上使用vLLM：
 
-插件管理
+使用WSL2 (Windows Subsystem for Linux)
+
+使用Docker容器
+
+尝试直接安装（有限支持，不推荐）
+
+
+下面我将详细介绍前两种方法，它们是最可靠的选择。
+方法1：通过WSL2安装vLLM（推荐）WSL2提供了在Wi
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2024-05-28 00:00" pubdate>
-                  2024-05-28
+                <time datetime="2025-04-09 00:00" pubdate>
+                  2025-04-09
+                </time>
+              
+            
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202502/7244c0c4e7d2.html">
+            
+            解决Word导出PDF时图片被压缩问题</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              问题背景在使用Microsoft Word进行文档编辑后，我们常常需要将其导出为PDF格式。然而，很多用户会遇到一个常见的问题：当将Word文档导出为PDF时，文档中的图片质量会明显下降，图片会被压缩，导致显示效果不佳。
+这个问题不仅影响了文档的视觉效果，而且有时可能导致一些细节丢失，特别是在需要打印或者传输高质量文档的情况下。
+解决方案经过一些测试，发现通过安装 Adobe Acrobat 并在
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-02-25 00:00" pubdate>
+                  2025-02-25
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202502/36627b5dc61e.html">
+            
+            Ollama+deepseek搭建本地AI大模型</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              简介虽然deepseek官方的价格已经很便宜了，但是考虑到数据泄露风险问题，在本地搭建一个可用的大模型就很有必要了！本文介绍如何通过Ollama搭建deepseek-r1:7b模型，实现可以在phpstorm里编程，可以通过chatbox进行聊天！！！
+OllamaOllama是干啥的Get up and running with large language models. 
+
+下载安装
+
+官网
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-02-12 00:00" pubdate>
+                  2025-02-12
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202502/709b761eec3a.html">
+            
+            使用Cloudflare Workers搭建Shiny应用</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              在这篇博客中，我记录了如何使用Cloudflare搭建Shiny应用的过程，具体步骤如下：
+在Cloudflare创建Worker首先，你需要登录到Cloudflare，在左侧菜单栏中选择【计算（Workers）】。接着进入你的Worker项目设置，点击【设置】按钮。
+
+在设置页面，点击【添加】按钮，创建新的变量并设置你的UUID变量。UUID是你所需要的一些信息，可以使用.env文件来快速配置多
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-02-06 00:00" pubdate>
+                  2025-02-06
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202501/3978ec7c90fc.html">
+            
+            TreeSize一款管理磁盘空间的工具</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              什么是 TreeSize？TreeSize 是一款功能强大的磁盘空间管理工具，适用于 Windows 操作系统。它能够帮助用户清晰地了解磁盘空间的使用情况，并通过图形化界面呈现磁盘、文件夹及文件的详细信息。无论是专业用户还是普通用户，TreeSize 都能有效地帮助你管理磁盘空间，发现和清理占用空间的文件。
+
+主要功能
+磁盘空间扫描TreeSize 可以扫描整个磁盘或指定目录，生成清晰的磁盘空间占
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-01-23 00:00" pubdate>
+                  2025-01-23
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202501/b976711bbb41.html">
+            
+            PowerToys让Windows像Mac一样优雅</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              简介是 Microsoft 开发的一组实用工具,可帮助高级用户调整和简化其 Windows 体验,从而提高工作效率
+下载地址：https://github.com/microsoft/PowerToys
+安装
+
+
+插件ChatGPT PowerToys下载地址：https://github.com/ferraridavide/ChatGPTPowerToys
+
+解压 Community.Power
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-01-17 00:00" pubdate>
+                  2025-01-17
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202501/ef22ec449ac3.html">
+            
+            Cursor永久使用方法</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              简介本文记录如何无限制的使用Cursor编辑器
+步骤
+注册一个无限邮的邮箱账号 2925.com ，例如：主邮箱账号xxx.2925.com 那么它可以有无限的副邮箱地址如 &#120;&#x78;&#120;&#x78;&#43;&#53;&#64;&#x32;&#57;&#x32;&#x35;&#46;&#99;&#111;&#109;、&#x78;&#120;&#120;&#x78;&#x2
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2025-01-10 00:00" pubdate>
+                  2025-01-10
+                </time>
+              
+            
+            
+              
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+                
+                  <span class="p-dot"></span><a href="/categories/%E6%9D%82%E6%96%87/%E6%8E%A8%E8%8D%90/">推荐</a>
+                
+              
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202412/5246a33476d7.html">
+            
+            Linux部署Nginx-UI</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              
+项目地址：https://github.com/0xJacky/nginx-ui
+简介通过这个开源的项目，可以在线查看服务器 CPU、内存、系统负载、磁盘使用率等指标；在线编辑 Nginx 配置文件；在线查看 Nginx 日志
+步骤1. 下载运行根据服务器情况下载对应版本的软件包
+
+查看服务器架构
+
+12uname -m # x86_64 表示 64 位架构；i386 表示 32 位架构
+
+
+解
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2024-12-19 00:00" pubdate>
+                  2024-12-19
                 </time>
               
             
@@ -555,7 +771,7 @@ header .header__right .dropdown-menus .dropdown-menu {
                 
                   <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/Web%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2/">Web服务器部署</a>
+                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/Nginx%E6%9C%8D%E5%8A%A1%E5%99%A8/">Nginx服务器</a>
                 
               
             
@@ -569,24 +785,53 @@ header .header__right .dropdown-menus .dropdown-menu {
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202405/2a476d867a41.html">
+            <a href="/202411/eb61b7cfaf98.html">
             
-            Windows 服务器安装 OpenSSH 服务</a>
+            clash verge rev部分配置</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              首先要确定自己的服务器是否支持安装openssh，下面是具体步骤
-参考连接：https://learn.microsoft.com/zh-cn/windows-server/administration/openssh/openssh_install_firstuse?tabs=gui
-
+              全局配置脚本123456789101112131415161718192021222324// Define main function (script entry)function main(config) &#123;  // 读取现有的规则  let oldRules = config.rules;    // 定义新的规则  let newRules = [    &quot;IP-CID
           </p>
           <div class="index-btm post-metas">
             
               
-                <time datetime="2024-05-28 00:00" pubdate>
-                  2024-05-28
+                <time datetime="2024-11-14 22:23" pubdate>
+                  2024-11-14
+                </time>
+              
+            
+            
+          </div>
+        </article>
+      </div>
+    
+  
+    
+      <div class="index-card">
+        
+        <article class="index-card-info">
+          <h3 class="index-header">
+            <a href="/202411/896c1520e5b2.html">
+            
+            局域网内实现https访问</a>
+          </h3>
+          <p class="index-excerpt">
+              
+              
+                
+              
+              背景在内网环境下，能否实现通过 https 的方式访问内网服务器提供的服务呢？且不希望看到浏览器的证书警告。答案是肯定的，我们可以在这台服务器上使用 mkcert 生成 HTTPS 证书，并在所有需要访问该服务的客户端 PC 上安装**根证书 ** ！！！
+创建根证书的意义当我们说 创建根证书 时，指的是生成一个 自签名证书，这个证书本身是“根证书颁发机构（CA）”的身份象征，意味着它是信任链的起
+          </p>
+          <div class="index-btm post-metas">
+            
+              
+                <time datetime="2024-11-14 00:00" pubdate>
+                  2024-11-14
                 </time>
               
             
@@ -595,250 +840,7 @@ header .header__right .dropdown-menus .dropdown-menu {
                 
                   <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
                 
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/Windows%E6%9C%8D%E5%8A%A1%E5%99%A8/">Windows服务器</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/af90b0421e68.html">
-            
-            Nginx服务器做代理服务器</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              问题如何通过nginx代理实现，从另一台电脑访问本地部署的开发环境项目
-解决1. 下载nginx服务软件https://nginx.org/en/download.html
-2. 进行配置找到目录 conf，里面有文件 nginx.conf。可以通过这个文件配置Nginx。
-1234567891011server &#123;	# 监听要开放服务的主机的8000端口（也就是部署了项目的的主机）  
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-30 00:00" pubdate>
-                  2024-04-30
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/Web%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2/">Web服务器部署</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/e801f08789ed.html">
-            
-            mysql navicat 自动执行定时任务/事件</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              查看mysql是否开启了定时任务1show variables like &#x27;event_scheduler&#x27;;
-
-
-查看event_scheduler如果为OFF或0就表示关闭 
-12#开启命令set global event_scheduler = on;
-
-这个时候，如果重启了mysql服务，发现 event_scheduler 又成 off 了，所以需要在mysql的配置
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-30 00:00" pubdate>
-                  2024-04-30
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/">实战</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/Mysql%E6%9C%8D%E5%8A%A1%E5%99%A8/">Mysql服务器</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/c37ea3024ebb.html">
-            
-            Springboot环境下java调用c语言生成的动态链接库文件</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              背景在项目中要求部分算法程序必须使用 C 或 C++ 进行开发，而项目使用的是 Java 程序，框架是Springboot，好在java中提供了JNI机制，允许 Java 代码调用本地（Native）代码，比如 C 或 C++ 编写的代码
-基本流程生成JNI头文件用于链接动态链接库
-
-编写一个Java类 AddJni.java
-
-12345678package net.xxx.jni;public
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-25 00:00" pubdate>
-                  2024-04-25
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/09-java%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">09-java相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/3f96fa1fe4a8.html">
-            
-            Springboot 集成 WebSocket</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              引入依赖12345&lt;dependency&gt;    &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;    &lt;artifactId&gt;spring-boot-starter-websocket&lt;/artifactId&gt;    &lt;version&gt;2.7.18&lt;/version&gt;&lt
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-23 00:00" pubdate>
-                  2024-04-23
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/01-Spring%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">01-Spring学习笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/9df34319e46f.html">
-            
-            Arthas的使用</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              背景：项目采用的 Springboot + docker部署 的方式，需要在线排查问题
-Arthas 官网地址：https://arthas.aliyun.com/
-简介Arthas 是一款线上监控诊断产品，通过全局视角实时查看应用 load、内存、gc、线程的状态信息，并能在不修改应用代码的情况下，对业务问题进行诊断，包括查看方法调用的出入参、异常，监测方法执行耗时，类加载信息等，大大提升线上问
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-23 00:00" pubdate>
-                  2024-04-23
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a>
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/09-java%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0/">09-java相关笔记</a>
-                
-              
-            
-          </div>
-        </article>
-      </div>
-    
-  
-    
-      <div class="index-card">
-        
-        <article class="index-card-info">
-          <h3 class="index-header">
-            <a href="/202404/382ee04ec34e.html">
-            
-            智博热电智慧大屏项目部署</a>
-          </h3>
-          <p class="index-excerpt">
-              
-              
-                
-              
-              后端Docker方式部署采用 docker 容器化技术进行部署
-数据库服务搭建创建my.cnf123456789[mysql]default-character-set=utf8[mysqld]character-set-server=utf8default-time_zone=&#x27;+8:00&#x27;log-error=/var/log/mysqld.logsql-mode=NO_AU
-          </p>
-          <div class="index-btm post-metas">
-            
-              
-                <time datetime="2024-04-22 00:00" pubdate>
-                  2024-04-22
-                </time>
-              
-            
-            
-              
-                
-                  <span class="p-dot"></span><a href="/categories/%E5%B7%A5%E4%BD%9C/">工作</a>
+                  <span class="p-dot"></span><a href="/categories/%E5%AE%9E%E6%88%98/%E5%B1%80%E5%9F%9F%E7%BD%91%E7%9B%B8%E5%85%B3/">局域网相关</a>
                 
               
             
@@ -852,7 +854,7 @@ Arthas 官网地址：https://arthas.aliyun.com/
 
     <nav aria-label="navigation">
       <span class="pagination" id="pagination">
-        <a class="extend prev" rel="prev" href="/">&lt;</a><a class="page-number" href="/">1</a><span class="page-number current">2</span><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/13/">13</a><a class="extend next" rel="next" href="/page/3/">&gt;</a>
+        <a class="extend prev" rel="prev" href="/">&lt;</a><a class="page-number" href="/">1</a><span class="page-number current">2</span><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/15/">15</a><a class="extend next" rel="next" href="/page/3/">&gt;</a>
       </span>
     </nav>
 
