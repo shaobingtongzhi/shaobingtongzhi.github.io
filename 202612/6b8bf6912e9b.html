@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+
+<head>
+    <meta charset="UTF-8">
+    
+    <link rel="apple-touch-icon" sizes="76x76" href="/null">
+    <link rel="icon" type="image/png" href="/null">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    <title>Mac 停在大版本不升级：软件更新红点的彻底解决 - 因为有你，所以精彩</title>
+    
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    
+    
+    <meta name="description" content="好看的皮囊千篇一律，有趣的灵魂万里挑一">
+    <meta name="author" content="nuc_八道门">
+    <meta name="keywords" content="">
+    <meta property="og:title" content="Mac 停在大版本不升级：软件更新红点的彻底解决"/>
+    <style>
+
+
+    
+    :root{
+        --shadow-color: rgba(0,0,0,0.2);
+        --sec-shadow: rgba(0,0,0,0.03);
+        --shadow-hover-color: rgba(0,0,0,0.28);
+        --first-text-color: #475b6d;
+        --second-text-color: #37475b;
+        --third-text-color: #858585;
+        --default-text-color: #505050;
+        --default-link-color: #007bff;
+        --link-color: #000000;
+        --second-link-color: #4F9BFA;
+        --code-color:rgba(27,31,35,.05);
+        --post-bkg-color: #fff;
+        --page-bkg-color: #f2f5f8;
+        --nav-a-hover-color: #3498db;
+        --post-sec-text-color: #718096;
+        --sec-bkg: #f2f5f8;
+        --color-mode: 'light';
+        --bkg-h: rgba(255,255,255,0.6);
+        --bkg-m: #e1e4e8;
+        --home-title-color: #4169E1;
+        --shadow: 0 4px 10px rgba(0,2,4,0.06),0 0 1px rgba(0,2,4,0.11);
+        --hr-color: #ddd;
+        --bg-t: #f4f4f4;
+        --nav-bkg: rgba(255,255,255,0.6);
+    }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-mode: 'dark';
+  }
+
+  :root:not([data-theme]) {
+    --first-text-color: hsla(0,0%,100%,0.92);
+    --second-text-color: hsla(0,0%,100%,0.86);
+    --third-text-color: #a7a9ad;
+    --default-text-color: #505050;
+    --default-link-color: #1589e9;
+    --link-color: #000000;
+    --second-link-color: #30a9de;
+    --post-bkg-color: #252d38;
+    --page-bkg-color: #181c27;
+    --nav-a-hover-color: #3498db;
+    --post-sec-text-color: #a7a9ad;
+    --sec-bkg: #364151;
+    --bkg-h: rgba(255,255,255,0.2);
+    --bkg-m: rgba(255,255,255,0.1);
+    --home-title-color: rgb(226, 82, 90);
+    --code-color:#3e4b5e;
+    --shadow: none;
+    --hr-color: #718096;
+    --bg-t: #364151;
+    --nav-bkg: rgba(13,17,23,0.6);
+  }
+}
+
+[data-theme='dark'] {
+    --shadow-color: rgba(0,0,0,0.2);
+    --shadow-hover-color: rgba(0,0,0,0.28);
+    --first-text-color: hsla(0,0%,100%,0.92);
+    --second-text-color: hsla(0,0%,100%,0.86);
+    --third-text-color: #a7a9ad;
+    --default-text-color: #505050;
+    --default-link-color: #1589e9;
+    --link-color: #000000;
+    --second-link-color: #30a9de;
+    --post-bkg-color: #252d38;
+    --page-bkg-color: #181c27;
+    --nav-a-hover-color: #3498db;
+    --post-sec-text-color: #a7a9ad;
+    --sec-bkg: #364151;
+    --bkg-h: rgba(255,255,255,0.2);
+    --bkg-m: rgba(255,255,255,0.1);
+    --home-title-color: rgb(226, 82, 90);
+    --code-color:#3e4b5e;
+    --shadow: none;
+    --hr-color: #718096;
+    --bg-t: #364151;
+    --nav-bkg: rgba(13,17,23,0.6);
+}
+
+</style>
+
+
+
+    
+<link rel="stylesheet" href="/css/custom.css">
+
+
+<style>
+#page-main,footer,.p-btn{
+    display: none;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+body {
+    background-color: var(--page-bkg-color);
+    color: var(--second-text-color);
+    overflow-y: scroll;
+    overflow-x: hidden;
+    transition: all .3s;
+}
+a {
+    color: var(--default-link-color);
+    text-decoration: none;
+    background-color: transparent;
+}
+a:hover{
+    color: var(--second-link-color);
+}
+.main-content,.post-card-main{
+    margin: 30px;
+}
+
+
+
+@media (max-width: 410px){
+    .post-card-main{
+        max-width: 350px!important;
+    }
+}
+
+@media (max-width: 980px){
+    .post-card-main{
+        max-width: 520px!important;
+    }
+}
+
+
+@media (min-width: 780px){ 
+    h3{
+        font-size: 1.5rem;
+        line-height: 1.5em;
+    }
+}
+@media (min-width: 1280px){ 
+    h3{
+        font-size: 1.7rem;
+        line-height: 1.5em;
+    }
+}
+@media (min-width: 2096px){ 
+    h3{
+        font-size: 1.8rem;
+        line-height: 1.5em;
+    }
+}
+
+.text-center{
+    text-align: center!important;
+}
+.middle-center{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    height: 100%;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    height: 54px;
+    padding: 0 1.25rem;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--bkg-m);
+    background-color: var(--nav-bkg);
+    backdrop-filter: blur(4px);
+    transition: all .3s;
+}
+header .header__left, header .header__right {
+    display: flex;
+    align-items: center;
+    font-family: rubik,sans-serif,Varela Round;
+}
+header .header__left .logo__text {
+    font-size: 18px;
+    font-weight: 450;
+    padding: 14.5px 10px;
+    border-radius: 5px;
+    color: var(--second-text-color);
+}
+header .header__right .navbar__menus {
+    height: 54px;
+    padding: 0 0 0 15px;
+}
+header .header__right .button {
+    color: var(--second-text-color);
+}
+header .header__right .navbar__menus .navbar-menu {
+    display: inline-block;
+    align-items: center;
+    height: 54px;
+    padding: 0 10px;
+    font-size: 16px;
+    line-height: 54px;
+}
+header .header__right .dropdown-icon {
+    display: none;
+    height: 54px;
+    padding: 15px 10px;
+    border: 0;
+    background-color: transparent;
+}
+header .header__right .dropdown-menus {
+    line-height: 2rem;
+    animation: slide-in .15s ease 1;
+    display: none;
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    top: calc(54px + 10px);
+    border-radius: 6px;
+    padding: 24px;
+    background-color: var(--page-bkg-color);
+    border: 1px solid var(--bkg-m);
+    z-index: 9999;
+    justify-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+header .header__right #btn-search, header .header__right #btn-toggle-dark{
+    display: inline-block;
+    padding:  18px 10px;
+    height: 25px;
+}
+header .header__right #btn-dropdown{
+  display: inline-block;
+  padding:  13.5px 0;
+}
+header .header__right .dropdown-menus .dropdown-menu {
+    padding: 10px;
+    color: var(--second-text-color);
+}
+@media screen and (max-width: 764px){
+.navbar__menus {
+    display: none!important;
+}
+.dropdown-icon {
+    display: inline-block!important;
+}
+}
+.p-btn{
+    position: fixed;
+    bottom: 1.2rem;
+    right: 1.2rem;
+    contain: layout;
+}
+.toc-btn,.click-btn{
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    align-items: center;
+    margin-top: .5rem;
+    font-size: .75rem;
+    background-color: var(--sec-bkg);
+    display: block;
+    padding: 0.9rem;
+    box-shadow: 0 0.3rem 0.6rem rgba(48,55,66,.15);
+    border: none;
+    border-radius: 0.5rem;
+    line-height: 1;
+    color: var(--first-text-color);
+}
+.toc-link{
+    color: var(--second-text-color);
+}
+
+#css-loading h3{
+    font-weight: 500;
+    font-size: 1.4rem;
+    text-align: center;
+    position: fixed;
+    top: 200px;
+    left: 0;
+    right: 0;
+    opacity: 0;
+    animation: cssLoad;
+    animation-delay: 0.3s;
+    -webkit-animation: cssLoad;
+    -webkit-animation-delay: 0.3s;
+}
+@keyframes cssLoad {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 0.9;
+    }
+}
+
+
+.memorial {
+    -webkit-filter: grayscale(100%);
+    -moz-filter: grayscale(100%);
+    -ms-filter: grayscale(100%);
+    -o-filter: grayscale(100%);
+    filter: grayscale(100%);
+    filter:progid:DXImageTransform.Microsoft.BasicImage(grayscale=1); filter:gray;
+}
+
+
+</style>
+
+    
+
+    
+        <!--
+        <link rel="stylesheet" href="/css/page.css" media="print"
+            onload="this.media='all';this.onload=null">
+        <noscript>-->
+            <link rel="stylesheet" href="/css/page.css">
+        <!--</noscript>-->
+    
+    
+    <link rel="stylesheet" href="/css/main.css" media="print" onload="this.media='all';this.onload=null">
+    <noscript>
+        <link rel="stylesheet" href="/css/main.css">
+    </noscript>
+
+    
+    <script src="/js/main.js"></script>
+    
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+    <body>
+        <header>
+            
+<div class="header__left">
+	<a href="/" class="button"><span class="logo__text">八一杠</span></a>
+</div>
+<div class="header__right">
+	<div class="navbar__menus">
+		
+		<a href="/" class="button">
+			<div class="navbar-menu">首页</div>
+		</a>
+		
+		<a href="/archives/" class="button">
+			<div class="navbar-menu">归档</div>
+		</a>
+		
+		<a href="/categories/" class="button">
+			<div class="navbar-menu">分类</div>
+		</a>
+		
+		<a href="/tags/" class="button">
+			<div class="navbar-menu">标签</div>
+		</a>
+		
+		<a href="/html" class="button">
+			<div class="navbar-menu">模版</div>
+		</a>
+		
+	</div>
+	
+	<a href="/search/" class="button">
+		<div id="btn-search">
+			<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1024 1024" width="24" height="24" fill="currentColor"
+				stroke="currentColor" stroke-width="32">
+				<path
+					d="M192 448c0-141.152 114.848-256 256-256s256 114.848 256 256-114.848 256-256 256-256-114.848-256-256z m710.624 409.376l-206.88-206.88A318.784 318.784 0 0 0 768 448c0-176.736-143.264-320-320-320S128 271.264 128 448s143.264 320 320 320a318.784 318.784 0 0 0 202.496-72.256l206.88 206.88 45.248-45.248z">
+				</path>
+			</svg>
+		</div>
+	</a>
+	
+	<a href="javaScript:void(0);" class="button" id="btn-toggle-dark">
+		<div>
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none"
+				stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+			</svg>
+		</div>
+	</a>
+	<a href="javaScript:void(0);" class="dropdown-icon button">
+		<div id="btn-dropdown">
+			<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1024 1024" width="24" height="24" fill="currentColor"
+				stroke="currentColor" stroke-width="32" stroke-linecap="round">
+				<path
+					d="M903.43 561.52H148.8c-13.25 0-24-10.75-24-24s10.75-24 24-24h754.63c13.25 0 24 10.75 24 24s-10.75 24-24 24zM903.43 204.31H148.8c-13.25 0-24-10.75-24-24s10.75-24 24-24h754.63c13.25 0 24 10.75 24 24s-10.75 24-24 24zM903.43 918.73H148.8c-13.25 0-24-10.75-24-24s10.75-24 24-24h754.63c13.25 0 24 10.75 24 24s-10.75 24-24 24z"
+					fill="currentColor"></path>
+			</svg>
+		</div>
+	</a>
+	<div class="dropdown-menus" id="dropdown-menus">
+		
+		<a href="/" class="dropdown-menu button">首页</a>
+		<br>
+		
+		<a href="/archives/" class="dropdown-menu button">归档</a>
+		<br>
+		
+		<a href="/categories/" class="dropdown-menu button">分类</a>
+		<br>
+		
+		<a href="/tags/" class="dropdown-menu button">标签</a>
+		<br>
+		
+		<a href="/html" class="dropdown-menu button">模版</a>
+		<br>
+		
+	</div>
+</div>
+
+        </header>
+        <div id="top"></div>
+        <div id="page-main" class="main-content">
+        <div class="mg-top">
+            
+
+<article class="page">
+<div id="post-meta-m">
+    <div class="post-meta" id="post-meta">
+  <h3>Mac 停在大版本不升级：软件更新红点的彻底解决</h3>
+    
+      <span class="post-meta-label">
+        nuc_八道门
+      </span>
+    
+    
+      <span class="post-meta-label">
+        <span class="p-dot"></span>
+        <time datetime="2026-12-12 00:00" pubdate>
+          2026-12-12
+        </time>
+      </span>
+    
+    
+      
+      <span class="post-meta">
+        <span class="p-dot"></span>
+        共 1.5k 字
+      </span>
+    
+    
+      
+      <span class="post-meta">
+        <span class="p-dot"></span>
+        
+        预计 
+        14
+         分钟
+      </span>
+    
+    
+      
+      <span class="post-meta">
+        <span class="p-dot"></span>
+        <span id="busuanzi_container_page_pv">
+          共 <span id="busuanzi_value_page_pv"></span> 次阅读
+        </span>
+      </span>
+    
+  </div>
+  
+</div>
+<div class="article-m">
+  <div class="post-toc">
+    
+      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E7%8E%B0%E8%B1%A1"><span class="toc-number">1.</span> <span class="toc-text">问题现象</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%88%E5%81%9A%E4%B8%80%E9%81%93%E9%80%89%E6%8B%A9%E9%A2%98%EF%BC%9A%E5%8D%87%E8%BF%98%E6%98%AF%E4%B8%8D%E5%8D%87"><span class="toc-number">2.</span> <span class="toc-text">先做一道选择题：升还是不升</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%BA%A2%E7%82%B9%E4%B8%BA%E4%BB%80%E4%B9%88%E9%82%A3%E4%B9%88%E9%9A%BE%E7%BC%A0"><span class="toc-number">3.</span> <span class="toc-text">红点为什么那么难缠</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%87%A0%E4%B8%AA%E4%B8%8D%E7%AE%A1%E7%94%A8%E7%9A%84%E5%8A%9E%E6%B3%95"><span class="toc-number">4.</span> <span class="toc-text">几个不管用的办法</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A0%B9%E6%B2%BB%E6%96%B9%E6%A1%88%EF%BC%9APin-MacOS"><span class="toc-number">5.</span> <span class="toc-text">根治方案：Pin-MacOS</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">5.1.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%AA%8C%E8%AF%81"><span class="toc-number">5.2.</span> <span class="toc-text">验证</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%98%E5%8E%9F"><span class="toc-number">5.3.</span> <span class="toc-text">还原</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%B8%80%E4%B8%AA%E5%BF%85%E9%A1%BB%E8%AF%B4%E6%B8%85%E7%9A%84%E5%8F%96%E8%88%8D"><span class="toc-number">6.</span> <span class="toc-text">一个必须说清的取舍</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8F%82%E8%80%83"><span class="toc-number">7.</span> <span class="toc-text">参考</span></a></li></ol>
+    
+  </div>
+    <div id="article">
+      <div id="post-content" class="markdown-body textretty">
+        <h1 id="问题现象"><a href="#问题现象" class="headerlink" title="问题现象"></a>问题现象</h1><p>系统偏好设置的 Dock 图标上挂着一个红色的 <code>1</code>，点开是「macOS Sequoia 15.8.3 可用」，7.87 GB。点「以后提醒我」，过几天它又回来。</p>
+<p>这台机器是 2018 款 13 寸 MacBook Pro（i7-8559U &#x2F; 16 GB &#x2F; Iris Plus 655），停在 macOS Monterey 12.7.6。红点本身不碍事，但它每天都在提醒你一件你不想处理的事——这才是真正烦人的地方。</p>
+<h1 id="先做一道选择题：升还是不升"><a href="#先做一道选择题：升还是不升" class="headerlink" title="先做一道选择题：升还是不升"></a>先做一道选择题：升还是不升</h1><p>在折腾红点之前，先把根本问题想清楚：<strong>这台机器到底该不该升到 15？</strong></p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>macOS 12.7.6 (Monterey)</th>
+<th>macOS 15.8.3 (Sequoia)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>发布 &#x2F; 性质</td>
+<td>2024 年 7 月，Monterey 最终版</td>
+<td>2026 年 11 月，Sequoia 维护版</td>
+</tr>
+<tr>
+<td>支持状态</td>
+<td>已终止支持（2024 年 9 月起）</td>
+<td>仍在收安全补丁</td>
+</tr>
+<tr>
+<td>硬件门槛</td>
+<td>低，2015 年后多数机型可跑</td>
+<td>较高，Intel 需 2018 年后 + 全系 Apple Silicon</td>
+</tr>
+<tr>
+<td>性能</td>
+<td>老机器上的成熟状态</td>
+<td>2018 Intel 机型实测有掉帧、风扇变勤、续航约 10% 下降</td>
+</tr>
+<tr>
+<td>新功能</td>
+<td>无</td>
+<td>Apple Intelligence 等——但 2018 Intel 用不上</td>
+</tr>
+<tr>
+<td>升级成本</td>
+<td>—</td>
+<td>跨 3 个大版本，开发环境要重装半天</td>
+</tr>
+</tbody></table>
+<p>关键点有两个：</p>
+<ol>
+<li><strong>这台机器的系统天花板就是 15</strong>。13 寸 MacBook Pro 从 2018 款起才进 Sequoia 支持名单，而 macOS 26 Tahoe &#x2F; 27 直接把 2018 款拒之门外。也就是说，15 是它能跑的最后一代。</li>
+<li><strong>升级的唯一实质收益是安全补丁</strong>，新功能它一样都用不上。而代价是实打实的性能下降和环境重建。</li>
+</ol>
+<p>所以对这台机器而言，不升是合理选择：<strong>升完不一定比现在好用</strong>。既然决定留住 12.7.6，接下来就只剩一件事——把那个红点干掉。</p>
+<h1 id="红点为什么那么难缠"><a href="#红点为什么那么难缠" class="headerlink" title="红点为什么那么难缠"></a>红点为什么那么难缠</h1><p>先搞清楚它从哪来，不然会走很多弯路。</p>
+<p>那个红色角标<strong>不是通知中心画的</strong>，而是 macOS 检测到有可用更新后，由软件更新模块直接打在 Dock 图标上的系统级角标。这带来两个后果：</p>
+<ul>
+<li>在「系统偏好设置 → 通知」里<strong>找不到「软件更新」这一项</strong>，自然也就没有「标记应用程序图标」的开关可关；</li>
+<li>你每打开一次软件更新面板，系统就重新检查一次更新，红点随之重新打上——<strong>关掉再开，它还在</strong>。</li>
+</ul>
+<p>理解了这点，下面这些失败尝试就都说得通了。</p>
+<h1 id="几个不管用的办法"><a href="#几个不管用的办法" class="headerlink" title="几个不管用的办法"></a>几个不管用的办法</h1><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>通知设置里关「软件更新」角标</td>
+<td>Monterey 的通知列表里压根没有这一项，无从下手</td>
+</tr>
+<tr>
+<td>软件更新 → 高级 → 关掉自动检查</td>
+<td>能管住未来，但<strong>已经挂着的红点不会消</strong>；再点开面板照样回来</td>
+</tr>
+<tr>
+<td>把图标从 Dock 拖走</td>
+<td>有效，眼不见心不烦；但要开设置时得走聚焦搜索，略麻烦</td>
+</tr>
+<tr>
+<td>装完 15.8.3</td>
+<td>红点肯定消，但代价上面说过了</td>
+</tr>
+</tbody></table>
+<p>顺带一提，那个 <code>defaults write com.apple.systempreferences AttentionPrefBundleIDs 0 &amp;&amp; killall Dock</code> 命令（见旧文<a href="./%E5%A6%82%E4%BD%95%E5%85%B3%E9%97%AD-Mac-%E6%9B%B4%E6%96%B0%E5%B0%8F%E7%BA%A2%E7%82%B9.md">如何关闭 Mac 更新小红点</a>）能用，但它是<strong>一次性擦除</strong>：只要再打开一次软件更新面板，红点就又回来了。对”每天都想打开设置看一眼”的人不适用。</p>
+<h1 id="根治方案：Pin-MacOS"><a href="#根治方案：Pin-MacOS" class="headerlink" title="根治方案：Pin-MacOS"></a>根治方案：Pin-MacOS</h1><p><a target="_blank" rel="noopener" href="https://github.com/hulatu/Pin-MacOS">Pin-MacOS</a> 是一个可完全还原的纯 shell 脚本，思路跟上面那些”擦角标”的方法完全不同——<strong>它从源头让系统发现不了更新</strong>：</p>
+<ul>
+<li>关闭系统原生更新提示（红点、弹窗、Safari 更新提醒一并消失）；</li>
+<li>在 <code>/etc/hosts</code> 里追加带标记的屏蔽段，拦住苹果更新服务器；</li>
+<li>禁用相关 launchd 通知任务；</li>
+<li>原配置全部备份，随时可一键还原。</li>
+</ul>
+<p>装完之后，打开软件更新面板看到的是「您的 Mac 运行的已是最新版本 — macOS Monterey 12.7.6」——世界清净。</p>
+<h2 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h2><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> https://github.com/hulatu/Pin-MacOS.git ~/Pin-MacOS</span><br><span class="line"><span class="built_in">cd</span> ~/Pin-MacOS</span><br><span class="line"><span class="built_in">chmod</span> +x pin-macos.sh</span><br><span class="line">sudo ./pin-macos.sh install</span><br></pre></td></tr></table></figure>
+
+<p>最后一步需要管理员密码。安装是幂等的，重复执行不会把备份覆盖成「已修改」的版本。</p>
+<h2 id="验证"><a href="#验证" class="headerlink" title="验证"></a>验证</h2><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">./pin-macos.sh status          <span class="comment"># 看安装状态，不需要 root</span></span><br><span class="line">sudo ./pin-macos.sh verify     <span class="comment"># 实际扫一次，确认拿不到更新</span></span><br></pre></td></tr></table></figure>
+
+<p><code>verify</code> 会真的调一次 <code>softwareupdate --list</code>，等待十几秒到一分钟。它有两种”成功”：扫不到任何更新，或者扫描直接失败、服务器不可达——后者其实更彻底。</p>
+<p>装完红点应当场消失；没消的话注销再登录一次。</p>
+<h2 id="还原"><a href="#还原" class="headerlink" title="还原"></a>还原</h2><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/Pin-MacOS &amp;&amp; sudo ./pin-macos.sh revert</span><br></pre></td></tr></table></figure>
+
+<p><code>hosts</code>、系统级和用户级偏好设置、launchd 任务全部回到安装前。备份留在 <code>/Library/Application Support/pin-macos/</code>，确认没问题后自己删掉即可。</p>
+<h1 id="一个必须说清的取舍"><a href="#一个必须说清的取舍" class="headerlink" title="一个必须说清的取舍"></a>一个必须说清的取舍</h1><p>Pin-MacOS 的作者在 README 里写得很直白：<strong>它不会自动安装安全补丁</strong>。</p>
+<p>对停在 15.x 的机器，脚本支持按版本白名单放行当前大版本内的小更新（比如 15.8.3 → 15.8.4）和同代 Safari，建议每隔一两个月手动跑一次 <code>pin-macos.sh update</code>。</p>
+<p>但对 12.7.6 来说情况更简单——Monterey 已经是最终版，<strong>本来就没有后续小更新可收</strong>。所以在这台机器上，Pin-MacOS 的作用就是纯粹消红点 + 防弹窗，正好对上需求。代价是系统确实不会收到任何安全修复，这是选择停在大版本的必然结果，不是工具的问题。</p>
+<p>真要有朝一日改主意想升级，<code>revert</code> 之后正常走系统更新即可。</p>
+<h1 id="参考"><a href="#参考" class="headerlink" title="参考"></a>参考</h1><ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/hulatu/Pin-MacOS">Pin-MacOS - GitHub</a></li>
+<li><a href="./%E5%A6%82%E4%BD%95%E5%85%B3%E9%97%AD-Mac-%E6%9B%B4%E6%96%B0%E5%B0%8F%E7%BA%A2%E7%82%B9.md">如何关闭 Mac 更新小红点（轻量版）</a></li>
+<li><a target="_blank" rel="noopener" href="https://support.apple.com/zh-cn/109033">确定你的 Mac 使用的是哪个 macOS 版本 - Apple 支持</a></li>
+<li><a target="_blank" rel="noopener" href="https://gist.github.com/vokhactri/2c4926368ff8d3efd9f96a80040c1fbc">clear-system-update-badge.sh - GitHub Gist</a></li>
+</ul>
+<p>红点这事，本质是”系统想让你升级”和”你不想升级”之间的拉锯。要么顺着它升，要么把它的嘴堵上——Pin-MacOS 属于后者，而且留了后悔药。</p>
+
+      </div>
+    </div>
+</div>
+
+<div class="post-category">
+
+    <div id="p-meta-i">
+        
+              
+                <a class="hover-with-bg" href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
+              
+                <a class="hover-with-bg" href="/categories/%E6%9D%82%E6%96%87/%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86/">问题处理</a>
+              
+          
+          
+              
+                <a class="hover-with-bg" href="/tags/macOS/"># macOS</a>
+              
+                <a class="hover-with-bg" href="/tags/%E8%BD%AF%E4%BB%B6%E6%9B%B4%E6%96%B0/"># 软件更新</a>
+              
+                <a class="hover-with-bg" href="/tags/Pin-MacOS/"># Pin-MacOS</a>
+              
+                <a class="hover-with-bg" href="/tags/Dock/"># Dock</a>
+              
+                <a class="hover-with-bg" href="/tags/%E7%BA%A2%E7%82%B9/"># 红点</a>
+              
+          
+    </div>
+</div>
+
+
+<div class="post-footer">
+  
+
+  <div class="post-copyright">
+    <p style="margin: 5px 0;">文章作者：<a href="/">nuc_八道门</a></p>
+    <p style="margin: 5px 0;">文章链接：<a href="https://shaobingtongzhi.github.io/202612/6b8bf6912e9b.html">https://shaobingtongzhi.github.io/202612/6b8bf6912e9b.html</a></p>
+    <p style="margin: 5px 0;">版权声明：本博客所有文章除特别声明外，均采用 <a target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh" rel="nofollow noopener noopener">CC BY-SA 4.0 协议</a> ，转载请注明出处，谢谢。</p>
+  </div>
+  
+</div>
+
+</article>
+
+
+        </div>
+        
+<footer class="text-center">
+    
+    
+    
+    
+    
+    <p>&copy;  2020 - 2023&nbsp;&nbsp;nuc_badaomen</p>
+    
+    <p>Powered by <a href="https://hexo.io" target="_blank">Hexo</a> | Theme by <a href="https://github.com/oCoke/hexo-theme-miracle" target="_blank">Miracle</a></p>
+    
+    
+</footer>
+
+<div class="p-btn">
+    
+        <a class="toc-btn" id="toc-btn"><i id="i-menu"></i></a>
+    
+    
+      <a class="toc-btn" id="share-btn"><i>
+        <svg t="1670124379155" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="2683" width="25" height="25"><path d="M395.946667 234.666667v64H256v469.333333h512V522.666667h64V768a64 64 0 0 1-64 64H256a64 64 0 0 1-64-64V298.666667a64 64 0 0 1 64-64h139.946667z m335.850666-87.914667l150.848 150.826667-158.378666 158.4-45.269334-45.248L748.394667 341.333333H672c-121.685333 0-220.714667 97.024-223.914667 217.941334L448 565.333333v85.333334h-64v-85.333334C384 406.272 512.938667 277.333333 672 277.333333h99.861333l-85.312-85.333333 45.248-45.248z" p-id="2684" fill="var(--first-text-color)"></path></svg>
+      </i></a>
+    
+    <a href="javascript:window.scrollTo({top:0,behavior:'smooth'});" class="click-btn">
+      <i id="i-up"></i>
+    </a>
+</div>
+
+<!-- SCRIPTS -->
+
+
+
+
+
+
+<script>
+    document.getElementById("btn-dropdown").addEventListener('click', () => {
+      toggleClass("#dropdown-menus","display-inline");
+    });
+    console.log('\n' + ' %c Powered by Hexo Theme Miracle ' + ' %c https://github.com/hifun-team/hexo-theme-miracle ' + '\n' + '\n', 'color: #fff; background: #4F9BFA; padding:5px 0;', 'background: #FFF; padding:5px 0;');
+
+    
+
+    
+  /* 小彩蛋: 饮茶先啦 */
+  setTimeout(() => {
+    var time = new Date();
+    if (time.getHours() == 15) {
+      let comment = document.createComment(' 三点几嚟！饮茶先啦！ ');
+      document.body.insertBefore(comment, document.getElementsByTagName('header')[0]);
+    }
+  },1);
+    
+</script>
+
+
+<script>
+    var postImg = document.querySelectorAll("article[class=page] img");
+    for (let imgi = 0; imgi < postImg.length; imgi++) {
+        postImg[imgi].onclick = () => {
+            let zoomImg = document.createElement("div");
+            zoomImg.id = "zoomImg";
+            zoomImg.innerHTML = `<div id="zoom-picture"></div>
+    <div class="poptrox-overlay"
+        style="position: fixed; left: 0px; top: 0px; z-index: 20000; width: 100%; height: 100%; text-align: center; cursor: zoom-out; opacity: 1;">
+        <div style="display:inline-block;height:100%;vertical-align:middle;"></div>
+        <div
+            style="position:absolute;left:0;top:0;width:100%;height:100%;background:#000000;opacity:0;filter:alpha(opacity=0);">
+        </div>
+        <div class="poptrox-popup"
+            style="display: inline-block; vertical-align: middle; position: relative; z-index: 1; cursor: zoom-out; min-width: 10px; min-height: 10px; width: auto; height: auto;">
+            <div class="loader" style="display: none;"></div>
+            <div class="pic" style="text-indent: 0px;"><img
+                    src="${ postImg[imgi].srcset || postImg[imgi].src }" alt="Loading..."
+                    style="vertical-align: bottom; max-width: 85vw; max-height: 85vh;"></div>
+        </div>
+    </div>`;
+            document.body.appendChild(zoomImg);
+                document.querySelector("#zoomImg").onclick = () => {
+                    document.querySelector("#zoomImg").remove();
+                }
+        }
+    }
+    
+</script>
+
+
+
+
+    <script>
+        query("#toc-btn")[0].onclick = () => {
+            if (query(".post-toc")[0].innerHTML) {
+                toggleClass(".post-toc", "display-inline");
+            }
+        }
+
+        if (!query(".post-toc")[0].innerHTML) {
+            addClass("#toc-btn","display-none");
+        }
+    </script>
+
+
+
+    <script>
+        query("#share-btn")[0].onclick = async () => {
+            let url = `${location.protocol}//${location.hostname}${location.port ? ":"+location.port:location.port}${location.pathname}#read=${sessionStorage.getItem(location.pathname+"_read_y") || ""}`;
+            try {
+                await navigator.clipboard.writeText(url);
+                prompt_core("分享链接已经复制至剪贴板", 4800, true);
+            } catch(e) {
+                prompt_core("分享链接复制失败，请手动复制<br/>"+url, 4800, false);
+            }
+        }
+    </script>
+
+
+
+
+
+    <script>
+        setTimeout(() => {
+            loadScriptFile({
+                url: "//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js",
+                loadType: "async"
+            });
+        },0);
+    </script>
+
+
+
+    <script>
+        const getScrollPosition = (el = window) => ({
+            x: el.pageXOffset !== undefined ? el.pageXOffset : el.scrollLeft,
+            y: el.pageYOffset !== undefined ? el.pageYOffset : el.scrollTop
+        });
+        // 此处的 750 是「页面元素的最大宽度」
+        var wx = document.getElementsByClassName("article-m")[0].clientWidth;
+        var wy = document.getElementsByClassName("article-m")[0].clientHeight;
+        function windowScroll() {
+            // 反复修改 确保页面尺寸不改变
+            wx = document.getElementsByClassName("article-m")[0].clientWidth;
+            wy = document.getElementsByClassName("article-m")[0].clientHeight;
+            let y = Math.round(getScrollPosition().y);
+            // console.log(y);
+            // 组合字符串，同时记录页面坐标，页面宽度和高度
+            let p = `${y}:${wx}:${wy}`;
+            // 写入到 sessionStorage 中
+            sessionStorage.setItem(location.pathname + "_read_y", p);
+        }
+        // URL 中是否包含传递的坐标信息
+        setTimeout(() => {
+            if (location.hash.split("#read=").length > 1) {
+                prompt_core("已有阅读进度，正在跳转", 4800, true);
+                // 分离字符串
+                let read_y = location.hash.split("#read=")[1];
+                read_y = read_y.split(":");
+                // 组合乘积，顺滑移动至坐标
+                window.scrollTo({top: Math.round(Number(read_y[0]) * Number(read_y[1] * Number(read_y[2] / wx / wy))), behavior: "smooth"});
+            } else {
+                // 从 sessionStorage 中获取
+                let read_y = sessionStorage.getItem(location.pathname + "_read_y") || "0:0:0";
+                read_y = read_y.split(":");
+                if (read_y[0] != "0") prompt_core("已有阅读进度，正在跳转", 4800, true);
+                window.scrollTo({top: Math.round(Number(read_y[0]) * Number(read_y[1] * Number(read_y[2] / wx / wy))), behavior: "smooth"});
+            }
+        }, 500);
+        window.onscroll = windowScroll;
+    </script>
+
+
+
+
+
+        </div>
+        <div id="css-loading">
+            <h3 class="text-center">加载中...</h3>
+        </div>
+        
+    </body>
+</html>
