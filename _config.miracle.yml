@@ -169,7 +169,7 @@ post:
     # 由 不蒜子 提供支持
     # Supported by busuanzi
     views:
-        enable: true
+        enable: false
         format: "共 {} 次阅读"
 
     # 评论插件
