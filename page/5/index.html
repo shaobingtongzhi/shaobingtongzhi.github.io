@@ -663,20 +663,18 @@ Scheduler 代表一个调度容器，一个调度容器中可以注册多个 Job
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202406/1896221cf1f1.html">
+            <a href="/202406/0540bec94519.html">
             
-            Springboot代码中判断是否生产环境</a>
+            Springboot读取自定义的yml配置文件</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              s
-思路：
-把系统的环境变量注入
-工具类源码：
-12345678910111213@Componentpublic class MyComponent &#123;    private static Environment environment;    @Autowired    public MyComponent(Environment environment) &#123;       
+              在开发中经常会遇到读取自定义的yml配置文件
+第一步：添加配置类
+123456789@Configurationpublic class LoadCustomYmlConfig &#123;    @Bean    public YamlPropertiesFactoryBean alarmParamBean()&#123;        YamlPropertiesFactoryBean ypf
           </p>
           <div class="index-btm post-metas">
             
@@ -705,18 +703,20 @@ Scheduler 代表一个调度容器，一个调度容器中可以注册多个 Job
         
         <article class="index-card-info">
           <h3 class="index-header">
-            <a href="/202406/0540bec94519.html">
+            <a href="/202406/1896221cf1f1.html">
             
-            Springboot读取自定义的yml配置文件</a>
+            Springboot代码中判断是否生产环境</a>
           </h3>
           <p class="index-excerpt">
               
               
                 
               
-              在开发中经常会遇到读取自定义的yml配置文件
-第一步：添加配置类
-123456789@Configurationpublic class LoadCustomYmlConfig &#123;    @Bean    public YamlPropertiesFactoryBean alarmParamBean()&#123;        YamlPropertiesFactoryBean ypf
+              s
+思路：
+把系统的环境变量注入
+工具类源码：
+12345678910111213@Componentpublic class MyComponent &#123;    private static Environment environment;    @Autowired    public MyComponent(Environment environment) &#123;       
           </p>
           <div class="index-btm post-metas">
             
@@ -929,15 +929,6 @@ Scheduler 代表一个调度容器，一个调度容器中可以注册多个 Job
 
 
 
-
-    <script>
-        setTimeout(() => {
-            loadScriptFile({
-                url: "//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js",
-                loadType: "async"
-            });
-        },0);
-    </script>
 
 
 

@@ -537,15 +537,6 @@ header .header__right .dropdown-menus .dropdown-menu {
 
 
 
-    <script>
-        setTimeout(() => {
-            loadScriptFile({
-                url: "//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js",
-                loadType: "async"
-            });
-        },0);
-    </script>
-
 
 
 
@@ -559,7 +550,18 @@ header .header__right .dropdown-menus .dropdown-menu {
         
     </body>
 </html>
- https://github.com/hifun-team/hexo-theme-miracle ' + '\n' + '\n', 'color: #fff; background: #4F9BFA; padding:5px 0;', 'background: #FFF; padding:5px 0;');
+PTS -->
+
+
+
+
+
+
+<script>
+    document.getElementById("btn-dropdown").addEventListener('click', () => {
+      toggleClass("#dropdown-menus","display-inline");
+    });
+    console.log('\n' + ' %c Powered by Hexo Theme Miracle ' + ' %c https://github.com/hifun-team/hexo-theme-miracle ' + '\n' + '\n', 'color: #fff; background: #4F9BFA; padding:5px 0;', 'background: #FFF; padding:5px 0;');
 
     
 
@@ -584,15 +586,6 @@ header .header__right .dropdown-menus .dropdown-menu {
 
 
 
-
-    <script>
-        setTimeout(() => {
-            loadScriptFile({
-                url: "//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js",
-                loadType: "async"
-            });
-        },0);
-    </script>
 
 
 
