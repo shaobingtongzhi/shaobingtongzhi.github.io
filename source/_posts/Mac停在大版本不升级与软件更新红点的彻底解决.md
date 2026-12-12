@@ -114,7 +114,7 @@ Pin-MacOS 的作者在 README 里写得很直白：**它不会自动安装安全
 # 参考
 
 - [Pin-MacOS - GitHub](https://github.com/hulatu/Pin-MacOS)
-- [如何关闭 Mac 更新小红点（轻量版）](./如何关闭-Mac-更新小红点.md)
+- [如何关闭 Mac 更新小红点（轻量版）](https://shaobingtongzhi.github.io/202401/f560541112fd.html)
 - [确定你的 Mac 使用的是哪个 macOS 版本 - Apple 支持](https://support.apple.com/zh-cn/109033)
 - [clear-system-update-badge.sh - GitHub Gist](https://gist.github.com/vokhactri/2c4926368ff8d3efd9f96a80040c1fbc)
 
